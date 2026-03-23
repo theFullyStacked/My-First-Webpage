@@ -1,0 +1,24 @@
+h2 {
+    color: red;
+}
+p {
+    color: grey;
+}
+button {
+    background-color: black;
+    color: white;
+}
+header{
+    text-align: center;
+    background-color: lightgray;
+    padding: 20px;
+}
+nav{
+    background-color: bisque;
+    padding: 10px;
+    margin: 10px;
+}
+nav a{
+    color: black;
+    text-decoration: none;
+}
